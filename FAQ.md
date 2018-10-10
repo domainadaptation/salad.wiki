@@ -1,5 +1,3 @@
-## salad FAQ
-
 ### 1. I just published a paper with a new algorithm. Can you add it to the library?
 
 Absolutely! Please [reach out directly](http://stes.io) or open a new issue in this repository.
