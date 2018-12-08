@@ -1,1 +1,6 @@
-Welcome to the salad wiki!
+# Features in following releases:
+
+## Algorithms
+
+- Semantic Segmentation
+- Instance Segmentation
