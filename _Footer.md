@@ -1,6 +1,1 @@
-# Features in following releases:
-
-## Algorithms
-
-- Semantic Segmentation
-- Instance Segmentation
+[domainadaptation.org](https://domainadaptation.org)
