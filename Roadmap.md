@@ -1,4 +1,4 @@
-# Features in following releases:
+# Features in following releases
 
 ## Algorithms
 
